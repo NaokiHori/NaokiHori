@@ -18,14 +18,14 @@
   },
   {
     "title": "Physics simulators",
-    "items": ["Collision", "Pendulum", "WebGL-NS-Solver", "Wave"]
+    "items": ["Collision", "Pendulum", "MyWebApps", "Wave"]
   },
   {
     "title": "Utility libraries",
-    "items": ["SimpleNpyIO", "MiniMockServer"]
+    "items": ["SimpleNpyIO", "MyMarkdownViewer", "MiniMockServer"]
   },
   {
     "title": "Others",
-    "items": ["NaokiHori", "C-Misc", "WebGLSandbox", "Trash"]
+    "items": ["NaokiHori", "C-Misc", "WebGLSandbox"]
   }
 ]
