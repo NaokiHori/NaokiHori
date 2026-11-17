@@ -22,7 +22,7 @@
   },
   {
     "title": "Utility libraries",
-    "items": ["SimpleNpyIO", "MyMarkdownViewer", "MiniMockServer"]
+    "items": ["SimpleNpyIO", "MyMarkdownViewer", "Komainu", "MiniMockServer"]
   },
   {
     "title": "Others",
