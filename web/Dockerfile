@@ -5,4 +5,4 @@ USER node
 WORKDIR /app
 
 COPY --chown=node:node tools/* .
-RUN npm install
+RUN npm ci --ignore-scripts
