@@ -7,7 +7,7 @@
       "SimpleVOFSolver",
       "SimpleTCSolver",
       "SimpleBubblyFlowSolver",
-      "SpectralNSSolver1",
+      "SpectralNSSolver",
       "CfdToolbox",
       "GPU-Fluid"
     ]
